@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>netsim-webrtc — demo</title>
+  </head>
+  <body>
+    <main>
+      <h1>netsim-webrtc</h1>
+      <p>A loopback call between two peer connections. Pick a network and watch the remote video degrade.</p>
+      <label>network <select id="profile"></select></label>
+      <div class="videos">
+        <figure><video id="local" autoplay muted playsinline></video><figcaption>sent</figcaption></figure>
+        <figure><video id="remote" autoplay muted playsinline></video><figcaption>received</figcaption></figure>
+      </div>
+      <pre id="stats"></pre>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

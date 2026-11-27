@@ -1,0 +1,47 @@
+{
+  "name": "netsim-webrtc",
+  "version": "0.1.0",
+  "description": "Make a real WebRTC call behave like a bad network — bandwidth, delay, jitter, loss — from the browser.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jonathan Gaius Kambire",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonGaius/netsim-webrtc.git"
+  },
+  "homepage": "https://github.com/JonGaius/netsim-webrtc#readme",
+  "keywords": [
+    "webrtc",
+    "network",
+    "simulation",
+    "testing",
+    "latency",
+    "jitter",
+    "packet-loss",
+    "low-bandwidth"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
