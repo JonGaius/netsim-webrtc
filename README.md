@@ -4,6 +4,8 @@
 
 `netsim-webrtc` degrades a real WebRTC call — bandwidth, delay, jitter, loss — from inside the browser. No proxy, no root, no OS tools.
 
+![The demo on the "2G / EDGE" profile: the received video is 1.6 s behind the sent one, 35 frames dropped, 2 freezes](docs/edge.png)
+
 ```ts
 import { createPeerConnection, netsim, profiles } from 'netsim-webrtc'
 
